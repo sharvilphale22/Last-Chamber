@@ -1,0 +1,17 @@
+{
+  "name": "last-chamber",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A supernatural multiplayer spectral duel",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check:game": "node scripts/game-check.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  }
+}
